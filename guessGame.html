@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guess The Number</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">🎯 Guess the Number</h1>
+    <p id="subtitle">Click start to begin the game</p>
+
+    <!-- Input + Guess (hidden initially) -->
+    <input
+      type="number"
+      id="guessInput"
+      placeholder="Enter your guess"
+      hidden
+    />
+
+    <button id="guessBtn" hidden>Guess</button>
+
+    <!-- Start Game -->
+    <button id="startBtn">Start Game</button>
+
+    <!-- Restart -->
+    <button id="restartBtn" class="restart" hidden>
+      Restart Game
+    </button>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
